@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Osito Abrazo",
+    "price": 24990,
+    "description": "Tejido con lana de algodón 100% hipoalergénica.",
+    "image": "./images/osi.jpg",
+    "badge": "Best Seller",
+    "bgClass": "bg-primary-container/20",
+    "alt": "Oso de peluche amigurumi tejido a crochet con lana marrón suave, con bufanda verde menta tejida, sobre fondo durazno iluminado por luz natural que resalta cada puntada"
+  },
+  {
+    "id": 2,
+    "name": "Conejito Saltarín",
+    "price": 28500,
+    "description": "Orejas extra largas para los mejores secretos.",
+    "image": "./images/cone.jpg",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Conejo amigurumi color crema con orejas largas y vestido azul pastel tejido, en ambiente etéreo con luces bokeh difuminadas al fondo"
+  },
+  {
+    "id": 3,
+    "name": "Dino Aventurero",
+    "price": 32000,
+    "description": "Un guardián jurásico para sueños épicos.",
+    "image": "./images/dino.jpg",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Dinosaurio verde amigurumi con placas amarillas en el lomo, expresión alegre de ojos grandes, sobre superficie clara con iluminación moderna"
+  }
+]
