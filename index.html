@@ -4,13 +4,24 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      name="description"
+      content="Amigurumi hechos a mano con amor. Descubre ositos, conejitos y dinosaurios tejidos 100% a crochet con materiales hipoalergénicos. Envíos a todo Argentina."
+    />
+    <meta
+      property="og:title"
+      content="Amigurumi Joy | Compañeros tejidos con amor"
+    />
+    <meta
+      property="og:description"
+      content="Amigurumi hechos a mano con amor. Ositos, conejitos y dinosaurios tejidos a crochet con materiales hipoalergénicos."
+    />
+    <meta property="og:image" content="./images/osi.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
     <title>Amigurumi Joy | Compañeros tejidos con amor</title>
     <link
       href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
       rel="stylesheet"
     />
     <link
@@ -38,25 +49,32 @@
           <a
             class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-body-md"
             href="#productos"
-            >Products</a
+            >Productos</a
           >
           <a
             class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-body-md"
             href="#resenas"
-            >Reviews</a
+            >Reseñas</a
           >
           <a
             class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-body-md"
             href="#contacto"
-            >Contact</a
+            >Contacto</a
           >
         </div>
         <div class="flex items-center gap-sm">
           <button
-            class="p-2 hover:scale-105 transition-transform duration-300 text-primary"
+            id="cart-btn"
+            class="relative p-2 hover:scale-105 transition-transform duration-300 text-primary"
+            aria-label="Abrir carrito de compras"
           >
             <span class="material-symbols-outlined" data-icon="shopping_cart"
               >shopping_cart</span
+            >
+            <span
+              id="cart-badge"
+              class="absolute -top-0.5 -right-0.5 bg-primary text-on-primary text-[10px] font-bold min-w-[18px] h-[18px] flex items-center justify-center rounded-full hidden px-0.5"
+              >0</span
             >
           </button>
           <button class="md:hidden p-2 text-primary">
@@ -129,133 +147,10 @@
               Elige el compañero perfecto para tu hogar
             </p>
           </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-md">
-            <div
-              class="bg-surface rounded-lg overflow-hidden group shadow-sm hover:shadow-xl transition-all duration-500 border border-primary/5"
-            >
-              <div
-                class="aspect-square bg-secondary-container/30 overflow-hidden p-6"
-              >
-                <img
-                  class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500"
-                  data-alt="A classic teddy bear amigurumi doll crocheted with soft, warm brown yarn, featuring a tiny knit scarf in mint green. The bear sits against a soft peach background, illuminated by gentle morning sunlight that highlights every crochet stitch. The image feels tactile and inviting, capturing the handcrafted essence of a comforting childhood toy."
-                  src="./images/osi.jpg"
-                />
-              </div>
-              <div class="p-6">
-                <div class="flex justify-between items-start mb-2">
-                  <h3 class="font-headline-sm text-headline-sm text-secondary">
-                    Osito Abrazo
-                  </h3>
-                  <span
-                    class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-label-md font-label-md"
-                    >Best Seller</span
-                  >
-                </div>
-                <p
-                  class="truncate text-body-md text-on-surface-variant mb-6 show-all-on-hover"
-                >
-                  Tejido con lana de algodón 100% hipoalergénica.
-                </p>
-                <div class="flex items-center justify-between">
-                  <span class="text-headline-sm font-bold text-primary"
-                    >$ 24.990,00</span
-                  >
-                  <button
-                    class="flex items-center gap-2 bg-primary text-on-primary px-4 py-2 rounded-full bouncy-hover"
-                  >
-                    <span
-                      class="material-symbols-outlined text-[20px]"
-                      data-icon="add_shopping_cart"
-                      >add_shopping_cart</span
-                    >
-                    <span class="font-label-md">Añadir</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-            <div
-              class="bg-surface rounded-lg overflow-hidden group shadow-sm hover:shadow-xl transition-all duration-500 border border-primary/5"
-            >
-              <div
-                class="aspect-square bg-primary-container/20 overflow-hidden p-6"
-              >
-                <img
-                  class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500"
-                  data-alt="An adorable long-eared bunny amigurumi in a soft cream color, wearing a miniature knitted dress in pastel blue. The rabbit is positioned in a whimsical, airy studio setting with soft bokeh lights in the background. The lighting is diffused and ethereal, highlighting the plush texture and the delicate craftsmanship of the ears and facial details."
-                  src="./images/cone.jpg"
-                />
-              </div>
-              <div class="p-6">
-                <h3
-                  class="font-headline-sm text-headline-sm text-secondary mb-2"
-                >
-                  Conejito Saltarín
-                </h3>
-                <p
-                  class="truncate text-body-md text-on-surface-variant mb-6 show-all-on-hover"
-                >
-                  Orejas extra largas para los mejores secretos.
-                </p>
-                <div class="flex items-center justify-between">
-                  <span class="text-headline-sm font-bold text-primary"
-                    >$ 28.500,00</span
-                  >
-                  <button
-                    class="flex items-center gap-2 bg-primary text-on-primary px-4 py-2 rounded-full bouncy-hover"
-                  >
-                    <span
-                      class="material-symbols-outlined text-[20px]"
-                      data-icon="add_shopping_cart"
-                      >add_shopping_cart</span
-                    >
-                    <span class="font-label-md">Añadir</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="bg-surface rounded-lg overflow-hidden group shadow-sm hover:shadow-xl transition-all duration-500 border border-primary/5"
-            >
-              <div
-                class="aspect-square bg-tertiary-container/30 overflow-hidden p-6"
-              >
-                <img
-                  class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500"
-                  data-alt="A friendly green dinosaur amigurumi with soft yellow plates along its back, standing on a light-colored surface. The lighting is crisp and modern, emphasizing the vibrant mint and yellow yarn colors. The dinosaur has a cheerful, wide-eyed expression, making it a perfect quirky gift for children or collectors who love whimsical prehistoric creatures."
-                  src="./images/dino.jpg"
-                />
-              </div>
-              <div class="p-6">
-                <h3
-                  class="font-headline-sm text-headline-sm text-secondary mb-2"
-                >
-                  Dino Aventurero
-                </h3>
-                <p
-                  class="truncate text-body-md text-on-surface-variant mb-6 show-all-on-hover"
-                >
-                  Un guardián jurásico para sueños épicos.
-                </p>
-                <div class="flex items-center justify-between">
-                  <span class="text-headline-sm font-bold text-primary"
-                    >$ 32.000,00</span
-                  >
-                  <button
-                    class="flex items-center gap-2 bg-primary text-on-primary px-4 py-2 rounded-full bouncy-hover"
-                  >
-                    <span
-                      class="material-symbols-outlined text-[20px]"
-                      data-icon="add_shopping_cart"
-                      >add_shopping_cart</span
-                    >
-                    <span class="font-label-md">Añadir</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
+          <div
+            id="productos-container"
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-md"
+          ></div>
         </div>
       </section>
       <section class="px-gutter py-xl relative" id="resenas">
@@ -299,8 +194,9 @@
             >
               <div class="flex items-center gap-4 mb-6">
                 <img
-                  alt="Client 1"
+                  alt="Foto de Laura M."
                   class="w-12 h-12 rounded-full object-cover border-2 border-primary-container"
+                  loading="lazy"
                   src="./images/lau.jpeg"
                 />
                 <div>
@@ -320,8 +216,9 @@
             >
               <div class="flex items-center gap-4 mb-6">
                 <img
-                  alt="Client 2"
+                  alt="Foto de David R."
                   class="w-12 h-12 rounded-full object-cover border-2 border-primary-container"
+                  loading="lazy"
                   src="./images/davi.jpeg"
                 />
                 <div>
@@ -341,8 +238,9 @@
             >
               <div class="flex items-center gap-4 mb-6">
                 <img
-                  alt="Client 3"
+                  alt="Foto de Sofía G."
                   class="w-12 h-12 rounded-full object-cover border-2 border-primary-container"
+                  loading="lazy"
                   src="./images/gab.jpg"
                 />
                 <div>
@@ -397,22 +295,6 @@
                   </p>
                 </div>
               </div>
-            </div>
-            <div class="flex gap-4 mt-10">
-              <a
-                class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center bouncy-hover"
-                href="#"
-              >
-                <span class="material-symbols-outlined">camera</span>
-              </a>
-              <a
-                class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center bouncy-hover"
-                href="#"
-              >
-                <span class="material-symbols-outlined"
-                  >social_leaderboard</span
-                >
-              </a>
             </div>
           </div>
           <div
@@ -525,5 +407,72 @@
         </div>
       </div>
     </footer>
+    <div
+      id="cart-overlay"
+      class="fixed inset-0 bg-black/30 backdrop-blur-sm z-40 hidden opacity-0 transition-opacity duration-300"
+      aria-hidden="true"
+    ></div>
+    <div
+      id="cart-drawer"
+      class="fixed top-0 right-0 h-full w-full sm:max-w-md bg-surface z-50 shadow-2xl translate-x-full transition-transform duration-300 ease-out flex flex-col"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Carrito de compras"
+      tabindex="-1"
+    >
+      <div
+        class="flex justify-between items-center px-gutter py-4 border-b border-surface-container"
+      >
+        <h3 class="font-headline-sm text-headline-sm text-primary">
+          Tu Carrito
+        </h3>
+        <button
+          id="cart-close"
+          class="p-2 hover:scale-105 transition-transform text-on-surface-variant"
+          aria-label="Cerrar carrito"
+        >
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div id="cart-items" class="flex-1 overflow-y-auto px-gutter py-4">
+        <div id="cart-empty" class="text-center py-12 text-on-surface-variant">
+          <span class="material-symbols-outlined text-[48px] mb-4 block"
+            >shopping_bag</span
+          >
+          <p class="font-label-md">Tu carrito está vacío</p>
+          <p class="text-body-md mt-2">
+            Agrega productos desde nuestro catálogo
+          </p>
+        </div>
+      </div>
+      <div
+        id="cart-footer"
+        class="border-t border-surface-container bg-surface-container-low px-gutter py-4 space-y-3 hidden"
+      >
+        <div class="flex justify-between items-center">
+          <span class="font-label-md text-on-surface">Total</span>
+          <span
+            id="cart-total"
+            class="font-headline-sm text-headline-sm font-bold text-primary"
+            >$ 0,00</span
+          >
+        </div>
+        <button
+          id="cart-checkout"
+          class="w-full bg-primary text-on-primary font-headline-sm py-3 rounded-full bouncy-hover shadow-lg"
+          aria-label="Finalizar compra"
+        >
+          Finalizar Compra
+        </button>
+        <button
+          id="cart-clear"
+          class="w-full text-on-surface-variant font-label-md py-2 hover:text-error transition-colors"
+          aria-label="Vaciar carrito"
+        >
+          Vaciar Carrito
+        </button>
+      </div>
+    </div>
+    <script src="script.js" defer></script>
   </body>
 </html>
