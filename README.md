@@ -69,12 +69,29 @@ En **Amigurumi Joy** realizamos diseños personalizados basados en:
 
 ---
 
+## 🛒 Funcionalidades
+
+- **Carrito de compras** con persistencia en localStorage
+- **Drawer lateral** para gestionar productos agregados
+- **Contador de productos** en tiempo real en el header
+- **Validación de formulario** con mensajes de error inline
+- **Carga dinámica** de productos desde archivo JSON
+- **SEO optimizado**: meta tags, sitemap.xml, robots.txt, lazy loading
+- **Accesibilidad**: navegación por teclado, atributos ARIA, textos alternativos descriptivos
+- **Diseño responsive**: adaptable a mobile, tablet y desktop
+
+---
+
 ## 🧵 Tecnologías Utilizadas
 
 Este e-commerce fue desarrollado utilizando:
 
 - HTML5
-- CSS3
+- CSS3 (con design tokens y sistema de diseño propio)
+- JavaScript (ES6+, vanilla)
+- Tailwind CSS (CDN, con plugins forms y container-queries)
+- Google Fonts (Quicksand, Plus Jakarta Sans, Material Symbols)
+- Formspree para envío de formulario de contacto
 
 ---
 
@@ -82,8 +99,38 @@ Este e-commerce fue desarrollado utilizando:
 
 ```
 📁 amigurumi-joy
- ├── index.html
- ├── styles.css
+ ├── index.html          # Página principal (SPA)
+ ├── styles.css           # Sistema de diseño + componentes
+ ├── script.js            # Lógica de productos, carrito, formulario
+ ├── products.json        # Datos de productos
+ ├── sitemap.xml          # Mapa del sitio para SEO
+ ├── robots.txt           # Reglas de indexación
  ├── README.md
  └── 📁 images/
+      ├── osi.jpg         # Osito Abrazo
+      ├── cone.jpg        # Conejito Saltarín
+      ├── dino.jpg        # Dino Aventurero
+      ├── lau.jpeg        # Foto cliente Laura
+      ├── davi.jpeg       # Foto cliente David
+      ├── gab.jpg         # Foto cliente Sofía
+      ├── abj.jpeg        # Poster del video hero
+      └── Amigurumi-Joy.mp4  # Video hero
 ```
+
+---
+
+## 📝 Actualizaciones
+
+### v1.0.0 — Julio 2026
+
+- Implementación del carrito de compras con drawer lateral y persistencia en localStorage
+- Contador de productos con badge animado en el header
+- Carga dinámica de productos desde `products.json` mediante fetch
+- Validación JavaScript del formulario de contacto (nombre, email, mensaje)
+- Mensajes de error inline con estilos del sistema de diseño
+- Toast de notificación al agregar/quitar productos
+- SEO: meta description, Open Graph, Twitter Card, sitemap.xml, robots.txt
+- Accesibilidad: alt text descriptivos, lazy loading, navegación por teclado (Escape)
+- Atributos ARIA en drawer y elementos interactivos
+- Eliminación de enlace duplicado de Material Symbols
+- Anclas con smooth scroll para navegación interna
