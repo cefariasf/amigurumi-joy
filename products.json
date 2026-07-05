@@ -28,5 +28,185 @@
     "badge": null,
     "bgClass": "bg-primary-container/20",
     "alt": "Dinosaurio verde amigurumi con placas amarillas en el lomo, expresión alegre de ojos grandes, sobre superficie clara con iluminación moderna"
+  },
+  {
+    "id": 4,
+    "name": "Abejita Lila",
+    "price": 26000,
+    "description": "Abejita amigurimi color lila con bufanda y alas color crema",
+    "image": "./images/abejita3.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi abejita lila alas bufanda crema"
+  },
+  {
+    "id": 5,
+    "name": "Capibara Marrón",
+    "price": 27850,
+    "description": "Capibara marron bufanda mostaza",
+    "image": "./images/capi2.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de capibara color marrón, con bufanda color mostaza, fondo etéreo"
+  },
+  {
+    "id": 6,
+    "name": "Capibara Caramelo",
+    "price": 25490,
+    "description": "Capibara caramelo bufanda ocre",
+    "image": "./images/capi3.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de capibara color caramelo, con bufanda color ocre, fondo etéreo"
+  },
+  {
+    "id": 7,
+    "name": "Capibara Sombrero",
+    "price": 28990,
+    "description": "Capibara sombrero",
+    "image": "./images/capibara.jpg",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de capibara color caramelo, con patas y cachetes rosas, con un sombrero multicolor"
+  },
+  {
+    "id": 8,
+    "name": "Conejita Blanca",
+    "price": 26490,
+    "description": "Conejita blanca con vestido rosa",
+    "image": "./images/conejita.jpg",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurimi de conejita color blanco, con vestido y moño color rosa"
+  },
+  {
+    "id": 9,
+    "name": "Conejito Bufanda",
+    "price": 23890,
+    "description": "Conejito con bufanda celeste",
+    "image": "./images/conejitobufanda.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de conejito color crudo, con bufanda color celeste"
+  },
+  {
+    "id": 10,
+    "name": "Dino Bufanda",
+    "price": 28949,
+    "description": "Dino verde",
+    "image": "./images/dino3.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de dinosaurio verde con bufanda mostaza y escamas marrones"
+  },
+  {
+    "id": 11,
+    "name": "Dino Turquesa",
+    "price": 26450,
+    "description": "Dino turquesa",
+    "image": "./images/dinobufanda.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de dinosaurio color turquesa, con bufanda color crema y esacamas color caramelo"
+  },
+  {
+    "id": 12,
+    "name": "Dino Verde",
+    "price": 26949,
+    "description": "Dino verde",
+    "image": "./images/dinobufanda2.jpg",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de color verde con bufanda color crema y escamas color turquesa"
+  },
+  {
+    "id": 13,
+    "name": "Osito marrón",
+    "price": 23490,
+    "description": "Osito verde",
+    "image": "./images/osito.jpg",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Osito verde bufanda crema"
+  },
+  {
+    "id": 14,
+    "name": "Osito Boca",
+    "price": 29450,
+    "description": "Osito azul bufanda mostaza",
+    "image": "./images/osito3.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de ostico color azul bufanda amarrilla y flor brodeired en mano izquierda"
+  },
+  {
+    "id": 15,
+    "name": "Osito Crema",
+    "price": 21390,
+    "description": "Osito crema bufanda verde",
+    "image": "./images/ositobufanda.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de osito color crema con bufanda color verde ocre"
+  },
+  {
+    "id": 16,
+    "name": "Sapito corazón",
+    "price": 29990,
+    "description": "Sapito corazón",
+    "image": "./images/sapito.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de sapito color verde con corazón rosa"
+  },
+  {
+    "id": 17,
+    "name": "Sapito invierno",
+    "price": 22990,
+    "description": "Sapito con bufanda púrpura",
+    "image": "./images/sapitobufanda.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de sapito color verde menta con bufanda color púrpura"
+  },
+  {
+    "id": 18,
+    "name": "Unicornio tierno",
+    "price": 29990,
+    "description": "Unicornio blanco con pelaje multicolor",
+    "image": "./images/unicornio.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de unicornio blanco con pelaje multicolor y cuerno dorado"
+  },
+  {
+    "id": 19,
+    "name": "Unicornio invierno",
+    "price": 19990,
+    "description": "Unicornio color crema con bufanda gris",
+    "image": "./images/unicorniobufanda.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de unicornio color crema con bufanda gris y pelaje y cola multicolor"
+  },
+  {
+    "id": 20,
+    "name": "Vaquita Blanca y Negra",
+    "price": 27990,
+    "description": "Vaquita blanca y negra con budanda crema",
+    "image": "./images/vaquita.jpg",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de vaquita blanca con manchas negras y bufanda con color crema"
+  },
+  {
+    "id": 21,
+    "name": "Vaquita crema y caramelo",
+    "price": 27990,
+    "description": "Vaquita blanca y caramelo",
+    "image": "./images/vaquitabufanda.png",
+    "badge": null,
+    "bgClass": "bg-primary-container/20",
+    "alt": "Amigurumi de vaquita crema con manchas caramelo y bufanda bordó"
   }
 ]

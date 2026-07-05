@@ -1,4 +1,4 @@
-# 🧸 [Amigurumi Joy](https://cefariasf.github.io/amigurumi-joy/)
+# 🧸 Amigurumi Joy
 
 Bienvenidos a **Amigurumi Joy**, una tienda online dedicada a la venta de amigurumis hechos a mano con amor, detalle y materiales de calidad.
 
